@@ -5,7 +5,7 @@
 Clone Repository:
 
 ```shell
-git clone https://github.com/matheuscristian/Discord-Spammer.git
+git clone https://github.com/NthCristian/discord_spammer.git
 ```
 
 If you are using Windows open `Spammer.bat`, if you are using Linux open `Spammer` (Which is a python file)
